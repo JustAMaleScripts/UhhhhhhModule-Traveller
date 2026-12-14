@@ -28,3 +28,7 @@ Copy the entire `UhhhhhhReanim/` folder from this repository directly into your 
 - **Non-destructive combat**: attacks strictly fling flingable `Humanoid` characters using `ReanimateFling` and never destroy or void static/map parts.
 - **Optional FE Limb + Hat**: supports worn whitelisted accessories (`15034807966` Rifle, `73493067082557` Big Darkheart, `89392828628286` F3X Cube).
 - **`48`-track local playlist UI** (`M`) with album covers (`29` PNGs), color theme editor (`N`), and command bar (`;`).
+
+## Credits & License
+- **Code License**: See [LICENSE](LICENSE) (MIT License for the Lua module code; credits **PolygonFox32** as the original Traveller creator).
+- **Soundtrack & Cover Art Credits**: All `48` audio tracks and `29` cover images belong to their respective artists — see the full tracklist and attribution table in [CREDITS.md](CREDITS.md).

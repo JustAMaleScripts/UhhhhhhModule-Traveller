@@ -1,0 +1,36 @@
+MIT License (Code Only)
+
+Copyright (c) 2026 JustAMaleScripts
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Lua source code in this repository (excluding third-party audio tracks,
+cover artwork, and third-party intellectual property), to deal in the Software
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice, this permission notice, and attribution to the
+original script creator (PolygonFox32) shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+THIRD-PARTY AUDIO & ARTWORK NOTICE
+
+The `.mp3` soundtrack files and `.png` cover images under
+`UhhhhhhReanim/Assets/Sounds/` are NOT covered by the MIT License above.
+All rights to those musical compositions, recordings, and cover artwork belong
+solely to their respective artists, composers, labels, and copyright holders.
+
+If you showcase, showcase in videos, re-host, or fork this module, you MUST
+credit the original artists listed in `CREDITS.md`. Any artist or rights
+holder may request removal of a track or cover by opening an issue or
+contacting the repository maintainer.
